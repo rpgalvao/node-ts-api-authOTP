@@ -1,0 +1,6 @@
+node_modules/
+plan/
+.env
+/generated/prisma
+
+/generated/prisma
